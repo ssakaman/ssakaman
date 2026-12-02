@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>푸마 맨시티 X C.P. COMPANY 앤썸 자켓 상세페이지</title>
+<style>
+@font-face{font-family:"NotoKR";font-weight:400;src:url(fonts/noto-sans-kr-korean-400-normal.woff2) format("woff2");unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7AF,U+3000-303F,U+FF00-FFEF}
+@font-face{font-family:"NotoKR";font-weight:400;src:url(fonts/noto-sans-kr-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-024F,U+2000-206F,U+20A9}
+@font-face{font-family:"NotoKR";font-weight:700;src:url(fonts/noto-sans-kr-korean-700-normal.woff2) format("woff2");unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7AF,U+3000-303F,U+FF00-FFEF}
+@font-face{font-family:"NotoKR";font-weight:700;src:url(fonts/noto-sans-kr-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-024F,U+2000-206F,U+20A9}
+@font-face{font-family:"NotoKR";font-weight:900;src:url(fonts/noto-sans-kr-korean-900-normal.woff2) format("woff2");unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7AF,U+3000-303F,U+FF00-FFEF}
+@font-face{font-family:"NotoKR";font-weight:900;src:url(fonts/noto-sans-kr-latin-900-normal.woff2) format("woff2");unicode-range:U+0000-024F,U+2000-206F,U+20A9}
+@font-face{font-family:"Oswald";font-weight:500;src:url(fonts/oswald-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Oswald";font-weight:700;src:url(fonts/oswald-latin-700-normal.woff2) format("woff2")}
+
+:root{
+  --ink:#0d0d0f; --ink-2:#17171a; --paper:#f4f1ea; --sky:#6cabdd; --syrup:#b9772f;
+  --mute:#8a8a90; --line:#2a2a2e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--ink)}
+body{word-break:keep-all;font-family:"NotoKR",sans-serif;color:var(--paper);-webkit-font-smoothing:antialiased}
+.page{width:1000px;height:5000px;overflow:hidden;position:relative;background:var(--ink)}
+.en{font-family:"Oswald","NotoKR",sans-serif;letter-spacing:.04em;text-transform:uppercase}
+img{display:block}
+.ph{background:#1d1d21 linear-gradient(135deg,#1d1d21,#26262b);position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.contain img{object-fit:contain;background:#ece9e2}
+
+/* 1. HERO 0–1150 */
+.hero{height:1150px;position:relative}
+.hero .ph{position:absolute;inset:0}
+.hero .ph img{object-fit:contain;background:#ece9e2}
+.hero .band{position:absolute;left:0;right:0;bottom:0;height:330px;
+  background:linear-gradient(to top,rgba(13,13,15,1) 45%,rgba(13,13,15,0));
+  padding:0 70px 60px;display:flex;flex-direction:column;justify-content:flex-end}
+.collab{display:flex;align-items:center;gap:18px;font-size:22px;font-weight:500;color:var(--sky)}
+.collab i{font-style:normal;color:var(--paper);opacity:.5}
+.hero h1{font-size:96px;font-weight:700;line-height:1;margin-top:18px}
+.hero .ko{font-size:30px;font-weight:700;margin-top:18px}
+.hero .code{font-size:18px;color:var(--mute);margin-top:10px;letter-spacing:.08em}
+
+/* 2. INTRO 1150–1600 */
+.intro{height:450px;padding:90px 70px 0;display:grid;grid-template-columns:240px 1fr;gap:50px;border-top:1px solid var(--line)}
+.kicker{font-size:18px;color:var(--sky);font-weight:500}
+.intro .num{font-family:"Oswald";font-size:150px;font-weight:700;line-height:.9;color:var(--ink-2);-webkit-text-stroke:1px #3a3a40;margin-top:20px}
+.intro h2{font-size:44px;font-weight:900;line-height:1.3}
+.intro h2 em{font-style:normal;color:var(--sky);white-space:nowrap}
+.intro p{font-size:21px;line-height:1.75;color:#c9c6bf;margin-top:28px}
+
+/* 3. BIG 1600–2600 */
+.big{height:1000px;padding:0 0 0 0}
+.big .ph{height:1000px}
+
+/* 4. COLOR STRIP 2600–2850 */
+.color{height:250px;background:var(--paper);color:var(--ink);display:flex;align-items:center;padding:0 70px;gap:50px}
+.swatch{width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2b2b2f,#0b0b0c 70%);
+  box-shadow:inset 0 0 0 6px var(--paper),0 0 0 2px #0b0b0c}
+.color .k{font-size:18px;color:#6b6860;font-weight:500}
+.color .v{font-size:40px;font-weight:900;margin-top:6px}
+.color .s{font-size:19px;color:#6b6860;margin-top:6px}
+
+/* 5. TWO-UP 2850–3550 */
+.two{height:700px;display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--ink)}
+.two .ph{height:700px}
+
+/* 6. DETAIL 3550–4250 */
+.detail{height:700px;display:grid;grid-template-columns:560px 1fr}
+.detail .ph{height:700px}
+.detail .txt{padding:90px 60px 0 60px;display:flex;flex-direction:column}
+.detail h3{font-size:34px;font-weight:900;line-height:1.35;margin-top:18px}
+.detail ul{list-style:none;margin-top:40px;border-top:1px solid var(--line)}
+.detail li{display:flex;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line);font-size:20px}
+.detail li b{font-weight:400;color:var(--mute)}
+.detail .ph.last{height:700px}
+
+/* 7. INFO 4250–5000 */
+.info{height:750px;background:var(--paper);color:var(--ink);padding:80px 70px 0}
+.info h4{font-size:34px;font-weight:900;margin-top:12px}
+.info .kicker{color:#3d7fb3}
+.tbl{margin-top:36px;border-top:3px solid var(--ink)}
+.tbl .r{display:grid;grid-template-columns:200px 1fr;border-bottom:1px solid #d6d2c8;font-size:20px}
+.tbl .r>div{padding:20px 0}
+.tbl .r>div:first-child{color:#6b6860;font-weight:700}
+.sizes{display:flex;gap:10px;flex-wrap:wrap}
+.sizes span{border:1.5px solid var(--ink);padding:6px 14px;font-size:17px;font-weight:700}
+.note{margin-top:34px;font-size:16px;line-height:1.8;color:#6b6860}
+.foot{position:absolute;left:70px;right:70px;bottom:44px;display:flex;justify-content:space-between;align-items:center;font-size:16px;color:#6b6860}
+.foot .en{font-size:20px;color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <section class="hero">
+    <div class="ph"><img src="https://shopby-images.cdn-nhncommerce.com/PARTNER/20261202/PARTNER_130469/2026120213594794cf1228c99c4a1983320db537dce824/PU_78751608_1000-01.png" alt=""></div>
+    <div class="band">
+      <div class="collab en">Puma <i>×</i> Manchester City <i>×</i> C.P. Company</div>
+      <h1 class="en">Anthem Jacket</h1>
+      <div class="ko">푸마 맨시티 X C.P. COMPANY 앤썸 자켓</div>
+      <div class="code en">Style No. 78751608 · Maple Syrup Black</div>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div>
+      <div class="kicker en">Collaboration</div>
+      <div class="num">01</div>
+    </div>
+    <div>
+      <h2>피치 위의 클럽,<br>거리 위의 <em>C.P. COMPANY</em></h2>
+      <p>푸마와 맨체스터 시티, 그리고 이탈리아 브랜드 C.P. COMPANY가 함께한 앤썸 자켓입니다. 경기장 입장 순간을 위한 앤썸 자켓을 블랙 톤으로 완성해, 매치데이는 물론 데일리 아우터로도 자연스럽게 활용할 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="big"><div class="ph"><img src="https://shopby-images.cdn-nhncommerce.com/PARTNER/20261202/PARTNER_130469/2026120213594794cf1228c99c4a1983320db537dce824/PU_78751608_1000-02.png" alt=""></div></section>
+
+  <section class="color">
+    <div class="swatch"></div>
+    <div>
+      <div class="k en">Colorway</div>
+      <div class="v">메이플 시럽 블랙</div>
+      <div class="s en">Maple Syrup Black</div>
+    </div>
+  </section>
+
+  <section class="two">
+    <div class="ph"><img src="https://shopby-images.cdn-nhncommerce.com/PARTNER/20261202/PARTNER_130469/2026120213594794cf1228c99c4a1983320db537dce824/PU_78751608_1000-03.png" alt=""></div>
+    <div class="ph"><img src="https://shopby-images.cdn-nhncommerce.com/PARTNER/20261202/PARTNER_130469/2026120213594794cf1228c99c4a1983320db537dce824/PU_78751608_1000-04.png" alt=""></div>
+  </section>
+
+  <section class="detail">
+    <div class="ph"><img src="https://shopby-images.cdn-nhncommerce.com/PARTNER/20261202/PARTNER_130469/2026120213594794cf1228c99c4a1983320db537dce824/PU_78751608_1000-05.png" alt=""></div>
+    <div class="txt">
+      <div class="kicker en">Details</div>
+      <h3>디테일까지<br>매치데이 무드 그대로</h3>
+      <ul>
+        <li><b>브랜드</b><span>PUMA</span></li>
+        <li><b>클럽</b><span>Manchester City</span></li>
+        <li><b>협업</b><span>C.P. COMPANY</span></li>
+        <li><b>분류</b><span>트레이닝 탑 · 자켓</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="info">
+    <div class="kicker en">Product Info</div>
+    <h4>상품 정보</h4>
+    <div class="tbl">
+      <div class="r"><div>상품명</div><div>푸마 맨시티 X C.P. COMPANY 앤썸 자켓</div></div>
+      <div class="r"><div>상품코드</div><div>78751608</div></div>
+      <div class="r"><div>색상</div><div>메이플 시럽 블랙</div></div>
+      <div class="r"><div>사이즈</div><div class="sizes"><span>090 (S)</span><span>095 (M)</span><span>100 (L)</span><span>105 (XL)</span><span>110 (2XL)</span><span>115 (3XL)</span></div></div>
+      <div class="r"><div>원산지</div><div>베트남</div></div>
+    </div>
+    <p class="note">· 모니터 해상도 및 촬영 환경에 따라 실제 색상과 다소 차이가 있을 수 있습니다.<br>· 사이즈별 실측은 상품 페이지의 사이즈 가이드를 참고해 주세요.</p>
+    <div class="foot"><span class="en">SSAKA.COM</span><span>PUMA × MANCHESTER CITY × C.P. COMPANY</span></div>
+  </section>
+
+</div>
+</body>
+</html>
