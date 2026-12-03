@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>롯데온 팝업 · PC 1000x600</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { width: 1000px; height: 600px; }
+  .popup { width: 1000px; height: 600px; display: flex; }
+  .popup::before { width: 560px; height: 560px; left: -200px; bottom: -280px; }
+  .popup::after  { width: 260px; height: 260px; left: 330px; top: -120px; }
+
+  .left { width: 480px; padding: 56px 0 48px 56px; display: flex; flex-direction: column; position: relative; z-index: 1; }
+  .eyebrow { font-size: 18px; padding: 8px 18px; align-self: flex-start; }
+  .title { font-size: 54px; margin-top: 22px; }
+  .hero-row { display: flex; align-items: flex-end; gap: 14px; margin-top: auto; }
+  .hero { font-size: 120px; }
+  .hero .unit { font-size: 64px; margin-left: 2px; margin-bottom: 6px; }
+  .hero-label { font-size: 26px; padding-bottom: 10px; }
+  .period { font-size: 20px; margin-top: 20px; }
+
+  .card {
+    flex: 1; margin: 32px 32px 32px 0; padding: 26px 36px 28px;
+    border-radius: 28px; display: flex; flex-direction: column; position: relative; z-index: 1;
+  }
+  .benefits { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; margin-bottom: 16px; }
+  .benefit { gap: 16px; padding: 18px 0; }
+  .benefit-no { font-size: 18px; width: 28px; }
+  .benefit-text strong { font-size: 22px; }
+  .benefit-text small { font-size: 16px; margin-top: 3px; }
+  .benefit-value { font-size: 28px; }
+  .cta { height: 72px; border-radius: 16px; font-size: 24px; margin-top: auto; }
+  .footnote { font-size: 13px; margin-top: 14px; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="popup">
+    <div class="left">
+      <span class="eyebrow" data-copy="eyebrow"></span>
+      <h1 class="title multiline" data-copy="title"></h1>
+      <div class="hero-row">
+        <div class="hero"><span data-copy="heroNumber"></span><span class="unit" data-copy="heroUnit"></span></div>
+        <div class="hero-label" data-copy="heroLabel"></div>
+      </div>
+      <p class="period" data-copy="period"></p>
+    </div>
+    <div class="card">
+      <ul class="benefits" data-benefits></ul>
+      <div class="cta" data-copy="cta"></div>
+      <p class="footnote" data-copy="footnote"></p>
+    </div>
+  </div>
+  <script src="copy.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
